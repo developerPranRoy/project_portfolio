@@ -1,0 +1,295 @@
+.font-open-sans {
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.btn {
+    background: #FD6E0A;
+    border: none;
+    border-radius: 5px;
+    padding: 18px 35px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.section-heading {
+    min-width: 827px;
+    text-align: center;
+    margin: 0 auto;
+
+}
+
+.section-heading p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    line-height: 30px;
+    color: #757575;
+    text-align: justify;
+
+}
+
+.section-heading h2 {
+    font-size: 35px;
+    margin-bottom: 30px;
+
+
+}
+
+.logo h2 {
+    font-size: 45px;
+    font-weight: 900;
+}
+
+.color-orange {
+    color: #FD6E0A;
+}
+
+nav .menu {
+    display: flex;
+    list-style-type: none;
+    gap: 50px;
+    align-items: center;
+}
+
+header {
+    background: #FFF8F3;
+    padding-top: 50px;
+    background: url(../images/developer.png), url(../images/header_bg.png), #FFF8F3;
+    background-position: 23px 38px, bottom right;
+    background-repeat: no-repeat;
+}
+
+nav .menu a {
+    font-size: 20px;
+    color: #474747;
+    text-decoration: none;
+}
+
+nav {
+    width: 71%;
+    min-width: 1140;
+    /* border: 1px solid; */
+    margin: 0px auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* banner============== */
+#banner .banner-content {
+    min-width: 585px;
+    min-height: 356px;
+}
+
+#banner {
+    /* border: 1px solid red; */
+    margin: 48px 38px 0 230px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+#banner .banner-content h2 {
+    font-size: 45px;
+    font-weight: 600;
+    color: #474747;
+    margin-bottom: 5px;
+}
+
+#banner .banner-content h1 {
+    font-size: 85px;
+    font-weight: bold;
+    color: #181818;
+    margin-bottom: 20px;
+}
+
+#banner .banner-content p {
+
+    font-size: 18px;
+    color: #757575;
+    line-height: 30px;
+    margin-bottom: 30px;
+}
+
+#banner .banner-img {
+    max-width: 585px;
+    vertical-align: middle;
+
+}
+
+#about,
+#skills,
+#resume {
+    padding-top: 130px;
+
+}
+
+#about .about-container {
+    width: 71%;
+    max-width: 1140px;
+    margin: 0 auto;
+    text-align: center;
+    background-color: #FFF8F3;
+    padding: 130px 156px;
+}
+
+#about .about-container .about-info {
+    display: flex;
+    justify-content: space-around;
+}
+
+.about-info p {
+    font-size: 20px;
+    line-height: 30px;
+    color: #757575;
+}
+
+.about-info h4 {
+    font-size: 20px;
+}
+
+#skills {
+    padding-top: 130px;
+
+}
+
+#skills .skills-container {
+    width: 71%;
+    min-width: 1140px;
+    margin: 0 auto;
+
+}
+
+.skills-box {
+    display: flex;
+    gap: 24px;
+
+}
+
+.skills-box .skill-card {
+    padding: 30px;
+    min-width: 268px;
+    box-shadow: 0 6px 50px 0 #929292;
+}
+
+.skill-card img {
+    min-width: 44px;
+    margin-bottom: 30px;
+
+}
+
+.skill-card h3 {
+    font-size: 20px;
+    color: #181818;
+    margin-bottom: 20px;
+
+}
+
+.skill-card p {
+
+    font-size: 18px;
+    color: #757575;
+    line-height: 28px;
+}
+
+.resume-container {
+    width: 71%;
+    min-width: 1140px;
+    margin: 113px auto 0;
+    display: flex;
+    gap: 24px;
+}
+
+.section-title {
+    color: #474747;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.resume-card {
+    min-width: 511px;
+    margin-right: 47px;
+}
+
+.card-title {
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #757575;
+}
+
+.card-info {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #757575;
+}
+
+.card-info .card-text {
+    font-size: 16px;
+    line-height: 28px;
+    color: #757575;
+}
+
+hr {
+    margin: 30px 0;
+}
+
+.text-center {
+    text-align: center;
+}
+
+footer {
+    margin-top: 130px;
+    background-color: #FFF8F3;
+    padding: 130px 0;
+}
+
+.footer-container {
+    width: 71%;
+    min-width: 1140px;
+    margin: 0 auto;
+    display: flex;
+    gap: 116px;
+    justify-content: space-between;
+}
+
+.social {
+    min-width: 562px;
+}
+
+.social p {
+    color: #474747;
+    font-size: 16px;
+    line-height: 28px;
+    margin-bottom: 30px;
+}
+
+.footer-container h2 {
+    font-size: 35px;
+    font-weight: bold;
+    color: #181818;
+    margin-bottom: 20px;
+}
+
+.social-connect a {
+    margin-right: 24px;
+}
+
+.form input[type="text"] , form textarea {
+    width: 460px;
+    padding: 18px 70px;
+    margin-bottom: 24px;
+    border: none;
+    border-radius: 5px;
+    color: #757575;
+
+}
